@@ -1,0 +1,130 @@
+{
+  "about": "oud: a synth engine of level 9 (docs/level-9.md): plucked strings in courses, the oud first, then saz, qanun and kora or harp. Each voice is one to three plucked strings, each a delay line one period of the note long at the unit's exact pitch (glides and bends followed frame by frame), plucked by a plectrum or a finger at a set point and detuned a few cents apart for the chorus of a double course, through a body of three resonances, spread left and right. A triple course runs its three strings at half the unit's rate (44.1 kHz, a six-point read) so that it costs about what a double course does. Stereo. Eight values: pluck, tone, course, decay on the knobs; body, type, pick, width with shift. 75,860 bytes of working memory a voice, cleared by its reset. Eight sounds of its own. T1 shows its own picture oud-page.svg standing in for the engine page: the oud with its strings, risha and rosettes, the type's pictogram and the eight values, each part moved or written only when its value changes; without the picture it paints the values on the base's blank page. It changes no place of the firmware and needs the base.",
+  "name": "oud",
+  "version": 6,
+  "interface": 1,
+  "build": "oud",
+  "sources": [
+    "examples/oud/oud.cpp",
+    "examples/oud/oud_card.s",
+    "examples/oud/oud_pictures.s"
+  ],
+  "works_with": [],
+  "serves": [],
+  "exports": [],
+  "pictures": [
+    {
+      "name": "oud-page.svg",
+      "file": "examples/oud/oud-page.svg.make"
+    }
+  ],
+  "card": {
+    "level": 9,
+    "frame": "oud_frame",
+    "pick": null,
+    "pictures": true,
+    "input": null,
+    "folders": [],
+    "asks": [
+      {
+        "kind": "engine",
+        "name": "oud",
+        "stereo": true,
+        "cycles": 40000,
+        "voice_bytes": 75860,
+        "voice_align": 32,
+        "render": "oud_engine_render",
+        "reset": "oud_engine_reset",
+        "shown": "oud_shown",
+        "params": [
+          {
+            "name": "pluck",
+            "low": 0,
+            "high": 127,
+            "start": 30
+          },
+          {
+            "name": "tone",
+            "low": 0,
+            "high": 127,
+            "start": 64
+          },
+          {
+            "name": "course",
+            "low": 0,
+            "high": 127,
+            "start": 40
+          },
+          {
+            "name": "decay",
+            "low": 0,
+            "high": 127,
+            "start": 70
+          },
+          {
+            "name": "body",
+            "low": 0,
+            "high": 127,
+            "start": 64
+          },
+          {
+            "name": "type",
+            "low": 0,
+            "high": 7,
+            "start": 0
+          },
+          {
+            "name": "pick",
+            "low": 0,
+            "high": 127,
+            "start": 64
+          },
+          {
+            "name": "width",
+            "low": 0,
+            "high": 127,
+            "start": 64
+          }
+        ],
+        "sounds": [
+          {
+            "name": "oud",
+            "file": "oud.json"
+          },
+          {
+            "name": "oud dark",
+            "file": "oud_dark.json"
+          },
+          {
+            "name": "saz",
+            "file": "saz.json"
+          },
+          {
+            "name": "qanun",
+            "file": "qanun.json"
+          },
+          {
+            "name": "kora",
+            "file": "kora.json"
+          },
+          {
+            "name": "bouzouki",
+            "file": "bouzouki.json"
+          },
+          {
+            "name": "harp",
+            "file": "harp.json"
+          },
+          {
+            "name": "lute",
+            "file": "lute.json"
+          }
+        ]
+      }
+    ]
+  },
+  "marks": [],
+  "named": true,
+  "sum": true,
+  "path": null
+}

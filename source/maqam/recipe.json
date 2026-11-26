@@ -1,0 +1,53 @@
+{
+  "about": "maqam: an intonation layer for the synth, a sequencer of level 5 (docs/level-5.md) with its values kept with the tape through level 7 (docs/level-7.md). At the end of the synth's list of sequencers. Chosen and switched on, it takes every key and every MIDI note, plays each with op1f_note_on and bends it at once with op1f_note_bend: a maqam's degree (rast, bayati, saba, hijaz, nahawand, kurd, ajam, sikah, huzam, suznak, hijazkar) by direction and flavour, or just intonation above the lowest held note (pure 5, pure 7). Notes struck hard get a slide or a trill, moved by the tick. Its page, the pack's own picture maqam-page.svg (a qanun whose mandal levers move with the bends) dressed by its parts, or without the picture the base's blank page painted by the pack, shows the mode, the tonic, the flavour, the ornament and the twelve keys' offsets. The four values are kept with the tape as maqam_settings. It changes no place of the firmware and needs the base.",
+  "name": "maqam",
+  "version": 3,
+  "interface": 1,
+  "build": "maqam",
+  "sources": [
+    "examples/maqam/maqam.cpp",
+    "examples/maqam/maqam_card.s",
+    "examples/maqam/maqam_pictures.s"
+  ],
+  "works_with": [],
+  "serves": [],
+  "exports": [],
+  "pictures": [
+    {
+      "name": "maqam-page.svg",
+      "file": "examples/maqam/maqam-page.svg.make"
+    }
+  ],
+  "card": {
+    "level": 7,
+    "frame": "maqam_frame",
+    "pick": null,
+    "pictures": true,
+    "input": "maqam_input",
+    "folders": [],
+    "asks": [
+      {
+        "kind": "sequencer",
+        "name": "maqam",
+        "synth_only": true,
+        "all_midi": true,
+        "shown": "maqam_shown",
+        "tick": "maqam_tick",
+        "key": "maqam_key",
+        "run": "maqam_run",
+        "octave": null,
+        "playing": null
+      },
+      {
+        "kind": "keeps",
+        "name": "maqam",
+        "changed": "maqam_changed",
+        "keys": [ { "name": "maqam_settings", "files": [ "tape" ] } ]
+      }
+    ]
+  },
+  "marks": [],
+  "named": true,
+  "sum": true,
+  "path": null
+}
