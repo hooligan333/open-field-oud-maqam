@@ -1,0 +1,7 @@
+{"changes": [
+  {"version": 3, "date": "2026-11-25", "items": [
+    "Each note's bend is sent again after the key goes down, so a seventh note plays the maqam pitch and not 12-tone equal.",
+    "In mono, legato and unison play modes the bend no longer lands on the wrong note, and every note gets its pitch.",
+    "Turn blue for the mode, ochre for the tonic, grey for flavour, orange for ornament; ornaments need a key struck harder than velocity 96."
+  ]}
+]}

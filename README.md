@@ -52,6 +52,8 @@ Played over MIDI by a script and recorded from the unit's own USB audio; only th
 
 `type`, `course`, `pluck` and `pick` are taken when a note is plucked. `tone`, `decay`, `body` and `width` act on ringing notes too.
 
+[oud/manual.md](oud/manual.md) has the steps card by card; the install page shows it beside the pack.
+
 ### Status
 
 **Tried on a unit** on 2026-11-25: OS 1.7.3, open-field 0.19 (base 37); it also starts on open-field 0.21 (base 39). The tests were run by remote control over USB: keys and knobs sent as MIDI, the unit's log, its USB audio, and a webcam on the screen.
@@ -111,6 +113,8 @@ All three play a stock sound, with the tuning pack on 12 equal.
 
 For ornaments the unit's keyboard velocity must be on (a system setting), or an external MIDI keyboard with velocity is used. The four values are kept with the tape, not with each sound.
 
+[maqam/manual.md](maqam/manual.md) has the steps card by card; the install page shows it beside the pack.
+
 ### Status
 
 **Tried on a unit** on 2026-11-25: OS 1.7.3, open-field 0.19 (base 37); it also starts on open-field 0.21 (base 39). Run by remote control over USB, as for oud.
@@ -149,6 +153,14 @@ Neither pack needs the other, and both need open-field's base, 0.12 (base 30) or
 | `oud.pack` | The pack oud, version 6 |
 | `maqam.pack` | The pack maqam, version 3 |
 | `docs/oud.md`, `docs/maqam.md` | The full guides |
+| `oud/manual.md` | oud's manual: the steps card by card, shown on the install page |
+| `oud/changes.json` | oud's notes of what changed in each version |
+| `oud/picture.png` | The tile picture the install page shows for oud |
+| `oud/pictures/` | The pictures of oud's manual |
+| `maqam/manual.md` | maqam's manual: the steps card by card, shown on the install page |
+| `maqam/changes.json` | maqam's notes of what changed in each version |
+| `maqam/picture.png` | The tile picture the install page shows for maqam |
+| `maqam/pictures/` | The pictures of maqam's manual |
 | `source/oud/` | oud's source: `oud.cpp` (the engine's entry and the page), `oud_core.h` (strings, body and tables), `recipe.json`, the eight sounds as `.json` files, `oud-page.svg.make` (the page's picture), `oud_card.s` and `oud_pictures.s` (made by the build) |
 | `source/maqam/` | maqam's source: `maqam.cpp` (keys, knobs and the page), `maqam_core.h` (the logic), `maqam_tables.h` (the cents), `recipe.json`, `maqam-page.svg.make` (the page's picture), `maqam_card.s` and `maqam_pictures.s` (made by the build) |
 | `media/oud-double-course.jpg`, `media/oud-qanun-triple-course.jpg`, `media/maqam-rast.jpg` | Photos of the unit's screen, taken by a webcam |
